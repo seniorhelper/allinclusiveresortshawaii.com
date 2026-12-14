@@ -12,6 +12,7 @@ NAV = [
     ("/ways-to-go-all-inclusive-in-hawaii/", "Ways to do it"),
     ("/islands/", "By island"),
     ("/cost/", "Cost"),
+    ("/hawaii-resort-fees/", "Resort fees"),
     ("/whats-included/", "What's included"),
     ("/families-and-couples/", "Families & couples"),
 ]
@@ -74,7 +75,7 @@ def schema(p):
     art_type = p.get("schema_type", "Article")
     if art_type:
         a = {"@type": art_type, "headline": p["h1"], "description": p["description"], "url": url,
-             "mainEntityOfPage": url, "datePublished": p.get("published", UPDATED), "dateModified": UPDATED,
+             "mainEntityOfPage": url, "datePublished": p.get("published", UPDATED), "dateModified": p.get("updated", UPDATED),
              "inLanguage": "en-US", "author": {"@type": "Organization", "name": SITE["name"], "url": BASE + "/about/"},
              "publisher": org(), "image": BASE + "/assets/og.jpg"}
         if p.get("about_place", True):
@@ -123,7 +124,7 @@ def page_head(p):
             '<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li>'
             f'<li aria-current="page">{html.escape(p["crumb"])}</li></ol></nav>'
             f'<h1>{p["h1"]}</h1><p class="lede">{p["lede"]}</p>'
-            f'<p class="meta">Updated <time datetime="{UPDATED}">{UPDATED_HUMAN}</time></p>'
+            f'<p class="meta">Updated <time datetime="{p.get("updated", UPDATED)}">{p.get("updated_human", UPDATED_HUMAN)}</time></p>'
             '</div></div>')
 
 
@@ -174,7 +175,7 @@ def main():
             f.write(render(p))
         print("wrote", os.path.relpath(out, ROOT))
     # sitemap
-    urls = "".join(f"<url><loc>{BASE}{p['path']}</loc><lastmod>{UPDATED}</lastmod></url>"
+    urls = "".join(f"<url><loc>{BASE}{p['path']}</loc><lastmod>{p.get('updated', UPDATED)}</lastmod></url>"
                    for p in PAGES if not p.get("noindex"))
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
