@@ -138,6 +138,9 @@ def faq_html(p):
             f'<h2 id="faq">{title}</h2>{rows}</div></section>')
 
 
+ZW_HEART = '<!-- zw-heart -->\n<div class="zw-heart" style="text-align:center;padding:14px 12px 18px;font:14px/1.4 system-ui,-apple-system,\'Segoe UI\',Roboto,Arial,sans-serif;background:transparent">\n<a href="https://eyetoad.com/" style="display:inline-flex;align-items:center;gap:8px;color:#333;text-decoration:none;font-weight:600"><span class="zw-beat" aria-hidden="true" style="display:inline-block;color:#e11d2e;font-size:18px">&#10084;</span><span>Need a website?</span></a>\n<style>.zw-beat{animation:zwbeat 1.2s ease-in-out infinite}@keyframes zwbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}}@media (prefers-reduced-motion:reduce){.zw-beat{animation:none}}</style>\n</div>\n'
+
+
 def footer():
     links = "".join(f'<li><a href="{h}">{html.escape(l)}</a></li>' for h, l in NAV[1:])
     return (
@@ -158,7 +161,7 @@ def footer():
 def render(p):
     scripts = "".join(f'<script src="{s}" defer></script>' for s in p.get("scripts", []))
     body = (header(p) + '\n<main id="main">' + page_head(p) + p["body"] + faq_html(p) + '</main>\n'
-            + footer() + scripts + '\n</body>\n</html>\n')
+            + footer() + scripts + ZW_HEART + '\n</body>\n</html>\n')
     return head(p) + "\n" + body
 
 
