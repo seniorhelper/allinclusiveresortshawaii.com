@@ -60,6 +60,7 @@ def head(p):
     ]
     for block in ([] if p.get("noindex") else schema(p)):
         out.append('<script type="application/ld+json">' + json.dumps(block, ensure_ascii=False, separators=(",", ":")) + '</script>')
+    out.append('<link rel="manifest" href="/site.webmanifest"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><script src="/install.js" defer></script>')
     out.append('</head>')
     return "\n".join(out)
 

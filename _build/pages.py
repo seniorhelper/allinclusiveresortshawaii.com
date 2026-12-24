@@ -121,7 +121,7 @@ PAGES.append({
 <p>A large part of Hawaii spending is activities: snorkel cruises, helicopter tours, ziplines, luaus. Book the two or three you care about before you fly so the money is spent at home, not on the trip. Most commercial luaus bundle dinner (buffet or plated) with the show, and some include a set number of drinks or an open bar. Inclusions vary a lot, so compare. Book popular sunset cruises and luaus early in peak seasons.</p>
 
 <h2>Putting it together: three sample approaches</h2>
-<div class="table-scroll"><table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <caption>How to combine the options</caption>
 <thead><tr><th scope="col">Style</th><th scope="col">Combine</th><th scope="col">Best for</th></tr></thead>
 <tbody>
@@ -146,7 +146,7 @@ PAGES.append({
 <section class="section"><div class="wrap narrow">
 <div class="answer"><p><strong>Quick pick:</strong> for the most self-contained resort feel, choose <strong>Ko Olina (Oahu)</strong> or <strong>Lanai</strong>. For easy, cheap eating without a car, <strong>Waikiki</strong>. For a classic beach-walk resort strip, <strong>Kaanapali</strong> or <strong>Wailea</strong> on Maui. For big resorts with lots on site, the Big Island's <strong>Kohala Coast</strong>. For lush scenery, accept that <strong>Kauai</strong> means a rental car and eating around.</p></div>
 
-<div class="table-scroll"><table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <caption>Resort areas at a glance</caption>
 <thead><tr><th scope="col">Area</th><th scope="col">"Bubble" feel</th><th scope="col">Food options nearby</th><th scope="col">Need a car?</th></tr></thead>
 <tbody>
@@ -246,7 +246,7 @@ PAGES.append({
 
 <h2>Hawaii lodging taxes in 2026</h2>
 <p>On January 1, 2026, Hawaii's state Transient Accommodations Tax (TAT) rose from 10.25% to 11%. This is the increase often called the "green fee." Each county adds its own room tax, and the general excise tax (GET) applies too. Here's how it stacks on a hotel bill:</p>
-<div class="table-scroll"><table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <caption>Taxes on a Hawaii hotel room, 2026</caption>
 <thead><tr><th scope="col">Tax</th><th scope="col">Rate</th><th scope="col">Source</th></tr></thead>
 <tbody>
@@ -297,7 +297,7 @@ PAGES.append({
 <section class="section"><div class="wrap narrow">
 <div class="answer"><p><strong>In short:</strong> a Hawaii resort rate covers your room. The resort fee adds a list of amenities that varies by property. Meals, drinks, parking, tips and most activities are paid separately. The table below shows typical patterns. Each property's own list is what counts.</p></div>
 
-<div class="table-scroll"><table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <caption>Typical inclusions compared</caption>
 <thead><tr><th scope="col">Item</th><th scope="col">Typical Caribbean / Mexico all-inclusive</th><th scope="col">Typical Hawaii resort</th><th scope="col">Hawaii inter-island cruise</th><th scope="col">Hawaii condo</th></tr></thead>
 <tbody>
@@ -521,7 +521,7 @@ PAGES.append({
 
 <h2>A worked example (hypothetical numbers)</h2>
 <p>The figures below are made up to show the method, not a quote from any resort. Say the room is $400 a night, the resort fee is $50, you stay five nights, taxes are about 18.5%, and self-parking is $40 a night.</p>
-<div class="table-scroll"><table>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
 <caption>Example: 5 nights at a hypothetical Hawaii resort</caption>
 <thead><tr><th scope="col">Line</th><th scope="col">Math</th><th scope="col">Amount</th></tr></thead>
 <tbody>
