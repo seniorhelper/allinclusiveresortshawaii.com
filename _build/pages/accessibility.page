@@ -1,0 +1,9 @@
+<!--{
+ "title": "Accessibility | All Inclusive Resorts Hawaii",
+ "desc": "Our accessibility goal, what we check on every page, how the moving bill on the home page behaves, and how to tell us about a problem.",
+ "h1": "Accessibility",
+ "lede": "We want everyone to be able to use this site, including people who use screen readers, keyboards, magnifiers or voice control.",
+ "crumb": "Accessibility",
+ "published": "2026-11-10"
+}-->
+<h2>Our goal</h2><p>We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1, Level AA.</p><h2>What we do</h2><p>We check pages for readable contrast, picture descriptions, labels on form fields, and layouts that work on a phone and when zoomed in. The paper bill on the home page unrolls once, with no sound. It stays still if your device asks for less motion. You can move it with the arrow keys, and every line on it is also written out as text below.</p><h2>What may not be perfect yet</h2><p>Sites we link to may not meet the guidelines. We cannot promise that every page here is free of problems.</p><h2>Tell us about a problem</h2><p>Use the <a href="/contact/">contact form</a> or call <a href="tel:18004818638">1-800-481-8638</a>. Tell us the page and what went wrong. We will help you get what you came for and work on the fix.</p>

@@ -20,11 +20,11 @@
     }
   ],
   "name": "All Inclusive Resorts Hawaii",
-  "short_name": "All Inclusive Resorts Hawaii",
+  "short_name": "Hawaii Bill",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#053b52"
+  "theme_color": "#ffc04a"
 }

@@ -1,0 +1,42 @@
+<!--{
+ "title": "Is This Hawaii Rate Really All-Inclusive? Free Checker",
+ "desc": "Tick what a Hawaii hotel rate lists. See what is prepaid, what you will still pay for, and get a ready-made email asking the hotel to confirm it.",
+ "h1": "Is this Hawaii rate really all-inclusive?",
+ "lede": "Open the rate details in another tab. Mark each line. You get a plain verdict and an email to send the hotel.",
+ "crumb": "Rate checker",
+ "published": "2026-12-24",
+ "app": "Hawaii all-inclusive rate checker",
+ "js": [
+  "/js/checker.js"
+ ],
+ "faqh": "Rate questions"
+}-->
+<div class="answer"><p><strong>Quick test:</strong> if lunch, dinner and drinks are not named in the rate, it is not all-inclusive, whatever the label says. In Hawaii it is usually a room with breakfast or a dining credit. That can still be a good deal once you know what is left to pay.</p></div>
+<section class="tool" aria-labelledby="chk"><h2 id="chk">Rate checker</h2><p>Mark a line "Prepaid" only if the rate says so in writing. Nothing you choose is saved or sent.</p>
+<form id="rate" novalidate><div class="pick" role="radiogroup" aria-labelledby="l-br"><p id="l-br">Breakfast every day</p><div><label><input type="radio" name="br" value="y"><span>Prepaid</span></label><label><input type="radio" name="br" value="n"><span>Extra</span></label><label><input type="radio" name="br" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-lu"><p id="l-lu">Lunch every day</p><div><label><input type="radio" name="lu" value="y"><span>Prepaid</span></label><label><input type="radio" name="lu" value="n"><span>Extra</span></label><label><input type="radio" name="lu" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-di"><p id="l-di">Dinner every day</p><div><label><input type="radio" name="di" value="y"><span>Prepaid</span></label><label><input type="radio" name="di" value="n"><span>Extra</span></label><label><input type="radio" name="di" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-so"><p id="l-so">Soft drinks and coffee</p><div><label><input type="radio" name="so" value="y"><span>Prepaid</span></label><label><input type="radio" name="so" value="n"><span>Extra</span></label><label><input type="radio" name="so" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-al"><p id="l-al">Alcohol</p><div><label><input type="radio" name="al" value="y"><span>Prepaid</span></label><label><input type="radio" name="al" value="n"><span>Extra</span></label><label><input type="radio" name="al" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-ti"><p id="l-ti">Tips</p><div><label><input type="radio" name="ti" value="y"><span>Prepaid</span></label><label><input type="radio" name="ti" value="n"><span>Extra</span></label><label><input type="radio" name="ti" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-fe"><p id="l-fe">Resort fee</p><div><label><input type="radio" name="fe" value="y"><span>Prepaid</span></label><label><input type="radio" name="fe" value="n"><span>Extra</span></label><label><input type="radio" name="fe" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-tx"><p id="l-tx">Lodging taxes</p><div><label><input type="radio" name="tx" value="y"><span>Prepaid</span></label><label><input type="radio" name="tx" value="n"><span>Extra</span></label><label><input type="radio" name="tx" value="q" checked><span>Not sure</span></label></div></div><div class="pick" role="radiogroup" aria-labelledby="l-pk"><p id="l-pk">Parking</p><div><label><input type="radio" name="pk" value="y"><span>Prepaid</span></label><label><input type="radio" name="pk" value="n"><span>Extra</span></label><label><input type="radio" name="pk" value="q" checked><span>Not sure</span></label></div></div></form>
+<div class="bill" aria-live="polite" id="verdict"><h3 id="v-h">MARK THE LINES ABOVE</h3><p id="v-p">Your result shows here.</p><dl id="v-l"></dl></div>
+<h3 class="noprint">Email to the hotel</h3><div class="copybox" id="mail"></div><div class="acts noprint"><button class="btn" type="button" id="copy">Copy the email</button></div><p class="msg" role="status" id="copied"></p>
+<noscript><p>The checker needs JavaScript. You can still use the list below.</p></noscript></section>
+<h2>What the usual labels mean</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Rate labels"><table><thead><tr><th scope="col">The label</th><th scope="col">What it usually covers</th><th scope="col">What to ask</th></tr></thead><tbody>
+<tr><th scope="row">"All-inclusive" filter</th><td>Whatever the booking site tagged. Often just a room</td><td>Which meals and drinks, by name?</td></tr>
+<tr><th scope="row">Breakfast included</th><td>One meal, often for two adults</td><td>Buffet, menu or credit? Children too?</td></tr>
+<tr><th scope="row">Dining or resort credit</th><td>A dollar amount to spend on site</td><td>Per night or per stay? Does it roll over?</td></tr>
+<tr><th scope="row">Half board</th><td>Breakfast and dinner</td><td>Which restaurants? Are drinks separate?</td></tr>
+<tr><th scope="row">Full board</th><td>Three meals</td><td>Are drinks, tax and tips in it?</td></tr>
+<tr><th scope="row">Vacation package</th><td>Flight and room, maybe a car</td><td>Is the resort fee in the price, or due at the desk?</td></tr></tbody></table></div>
+<h2>What a credit is really worth</h2>
+<p>Say one rate is $60 a night more and comes with a $75 nightly dining credit. It looks like $15 of free food. Now add tax. If the hotel taxes the whole rate as a room at 18.7%, that $60 costs you $71.22. You are $3.78 ahead, and only on nights you spend the full $75.</p>
+<p>Skip the resort restaurant once in a five-night stay and you spend $300 of credit for $356.10. The cheaper rate wins. These are example numbers. Use the ones in your quote, and ask the hotel how it taxes the package.</p>
+<h2>What the first price has to show</h2>
+<p>Under a federal rule on short-term lodging, the advertised price has to include mandatory fees and has to stand out more than other prices. Government charges can be left out of that total (<a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-464">16 CFR part 464</a>). So a required resort fee belongs in the first number you see. Taxes, optional parking and food may not be there. Our page on <a href="/hawaii-resort-fees/">resort and parking fees</a> covers the checkout screen line by line.</p>
+<h2>After the hotel replies</h2>
+<ol><li>Save the reply with your booking. A name and a date help at the front desk.</li><li>Put the lines marked "Extra" into the <a href="/cost/">trip cost estimator</a>.</li><li>Compare that total with the plain room rate, not with the label.</li></ol>
+
+<!--faq-->
+<h3>What does all-inclusive mean on a Hawaii hotel listing?</h3>
+<p>There is no single legal checklist for the phrase, and booking sites use it loosely. On Hawaii listings it often means a room with breakfast or a credit. The rate details, or a written answer from the hotel, are what count.</p>
+<h3>Does a breakfast-included rate cover everyone in the room?</h3>
+<p>Not always. Many rates say "for two." Ask about a third guest and children, and whether it is a full breakfast, a buffet or a fixed credit.</p>
+<h3>Is a resort credit the same as a meal plan?</h3>
+<p>No. A credit is a set dollar amount. Once it is spent, you pay. Ask whether it is per stay or per night, whether unused money carries over, and whether it covers tax and tips.</p>

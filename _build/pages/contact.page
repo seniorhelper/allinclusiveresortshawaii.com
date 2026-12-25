@@ -1,0 +1,17 @@
+<!--{
+ "title": "Contact | All Inclusive Resorts Hawaii",
+ "desc": "Send a correction, a source, an accessibility report or an advertising question to the editors of All Inclusive Resorts Hawaii. We do not take bookings.",
+ "h1": "Contact us",
+ "lede": "Corrections, sources and questions are welcome. We cannot book, change or cancel a trip. For that, contact your hotel, airline or booking site.",
+ "crumb": "Contact",
+ "published": "2026-12-24",
+ "js": [
+  "/lead-send.js"
+ ]
+}-->
+<h2>Send a message</h2><form class="form" id="contact-form" data-lead action="https://clients.eyetoad.com/lead/send.php" method="post" toolname="contact_editorial_team" tooldescription="Send a correction, source, accessibility report or advertising question to the editors of All Inclusive Resorts Hawaii. Not for hotel bookings." data-done="Thank you. Your message reached us. We typically get back to you within 24 to 48 hours."><input type="hidden" name="_subject" value="Site message - allinclusiveresortshawaii.com"><input type="hidden" name="form_type" value="editorial"><div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+<div><label for="topic">What is it about?</label><select id="topic" name="topic" required><option value="">Choose one</option><option>A mistake on a page</option><option>A hotel package to look at</option><option>A question about a guide</option><option>Accessibility problem</option><option>Advertising</option><option>Something else</option></select></div>
+<div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required maxlength="100"></div><div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="150"></div>
+<div><label for="message-t">Message</label><textarea id="message-t" name="message" required maxlength="4000" toolparamdescription="Include the page address if this is a correction"></textarea></div>
+<label class="check"><input type="checkbox" name="consent" value="yes" required><span>You may use these details to answer my message. See the <a href="/privacy/">privacy policy</a>.</span></label><div><button class="btn" type="submit">Send my message</button></div><p class="msg" role="alert"></p></form>
+<h2>Prefer to call?</h2><p>The site office is Eye To Ad Media: <a href="tel:18004818638">1-800-481-8638</a>. Please say you are calling about All Inclusive Resorts Hawaii.</p>

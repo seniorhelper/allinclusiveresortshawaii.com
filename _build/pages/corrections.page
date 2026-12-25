@@ -1,0 +1,14 @@
+<!--{
+ "title": "Corrections | All Inclusive Resorts Hawaii",
+ "desc": "How to report a mistake on our Hawaii cost guide, what we do when a fee, tax or package has changed, and a dated log of what we have corrected.",
+ "h1": "Corrections",
+ "lede": "Fees move and packages end. If a page is out of date, send us the page address and a link to the newer source.",
+ "crumb": "Corrections",
+ "published": "2026-12-24"
+}-->
+<p><a class="btn" href="/contact/">Report a mistake</a></p><h2>What happens next</h2><ol><li><strong>Money errors go first.</strong> If a wrong tax, fee or date could cost you, we fix or remove that line before anything else.</li><li>We compare the page with its source and look for a newer one.</li><li>We change the page and its date.</li><li>If the meaning changed, we add it to the log below.</li></ol><p>We typically get back to you within 24 to 48 hours.</p>
+<h2>Correction log</h2><div class="table-scroll" tabindex="0" role="region" aria-label="Correction log"><table><thead><tr><th scope="col">Date</th><th scope="col">What changed</th></tr></thead><tbody>
+<tr><td>Dec 24, 2026</td><td>Resort fees page: we said the Green Fee applies to cruise ships. A federal appeals court blocked that cruise tax on December 31, 2025, during an appeal. The page now says so. The hotel tax increase is not affected.</td></tr>
+<tr><td>Dec 24, 2026</td><td>Resort fees page: removed a $50 parking figure. The source did not make clear whether it was a nightly charge.</td></tr>
+<tr><td>Dec 24, 2026</td><td>Home page: removed statements about past all-inclusive experiments in Hawaii, small luxury properties and how hotel wages rank. We had no source for them.</td></tr>
+<tr><td>Dec 24, 2026</td><td>Trip cost estimator: added drinks and tips, which the old version left out of the total.</td></tr></tbody></table></div>

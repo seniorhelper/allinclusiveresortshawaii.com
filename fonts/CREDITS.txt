@@ -1,0 +1,4 @@
+Gabarito: copyright 2023 The Gabarito Project Authors. SIL Open Font License 1.1. https://github.com/naipefoundry/gabarito
+Hanken Grotesk: copyright The Hanken Grotesk Project Authors. SIL Open Font License 1.1. https://github.com/marcologous/hanken-grotesk
+Spline Sans Mono: copyright 2022 The Spline Sans Mono Project Authors. SIL Open Font License 1.1. https://github.com/SorkinType/SplineSansMono
+License text: https://openfontlicense.org

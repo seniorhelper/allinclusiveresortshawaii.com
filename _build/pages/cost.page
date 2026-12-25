@@ -1,0 +1,63 @@
+<!--{
+ "title": "Hawaii Trip Cost Estimator: Room, Fees, Tax, Food (2026)",
+ "desc": "Type in your real Hawaii quote and see the whole bill: room, resort fee, 2026 lodging tax, parking, food, drinks and tips. Compare it with an all-inclusive.",
+ "h1": "Add up the whole Hawaii bill",
+ "lede": "Start with the quote you were given. Add what it leaves out. Then set the total beside an all-inclusive price, if you have one.",
+ "crumb": "Trip cost",
+ "published": "2026-11-10",
+ "faqh": "Hawaii trip cost questions",
+ "app": "Hawaii trip cost estimator",
+ "js": [
+  "/assets/calc.js"
+ ]
+}-->
+<div class="answer"><p><strong>The honest formula:</strong> (nightly room rate + daily resort fee) × nights × about 1.18–1.19 for taxes, plus parking, food, drinks, tips and activities. After the room, food is usually the line you control most.</p></div>
+
+<section class="tool" aria-labelledby="est"><h2 id="est">Trip cost estimator</h2>
+<p>The numbers below are examples so you can see it work. Swap in your own. Nothing you type is saved or sent.</p>
+<form id="calc" novalidate>
+<fieldset class="grid"><legend>The stay</legend><div><label for="nights">Nights</label><input id="nights" type="number" inputmode="decimal" min="0" value="7"></div><div><label for="room">Room rate per night ($)</label><input id="room" type="number" inputmode="decimal" min="0" value="400"><span class="hint">Before taxes</span></div><div><label for="fee">Resort fee per night ($)</label><input id="fee" type="number" inputmode="decimal" min="0" value="50"><span class="hint">0 if there is none</span></div><div><label for="tax">Lodging tax (%)</label><input id="tax" type="number" inputmode="decimal" min="0" value="18.7" step="0.1"><span class="hint">2026 rates, explained below</span></div><div><label for="parking">Hotel parking per night ($)</label><input id="parking" type="number" inputmode="decimal" min="0" value="45"><span class="hint">0 if no car</span></div><div><label for="car">Rental car, whole trip ($)</label><input id="car" type="number" inputmode="decimal" min="0" value="0"></div></fieldset>
+<fieldset class="grid"><legend>The people and the food</legend><div><label for="adults">Adults</label><input id="adults" type="number" inputmode="decimal" min="0" value="2"></div><div><label for="kids">Kids</label><input id="kids" type="number" inputmode="decimal" min="0" value="0"><span class="hint">Food counted at 60% of an adult</span></div><div class="full"><label for="food-style">How will you eat?</label><select id="food-style"><option value="60">Mostly groceries and casual spots</option><option value="110" selected>A mix of casual and resort dining</option><option value="180">Mostly resort restaurants</option></select><span class="hint">Our rough planning figures, not survey data. See <a href="/hawaii-food-budget/">how we build them</a>, or type your own.</span></div><div><label for="food">Food per adult per day ($)</label><input id="food" type="number" inputmode="decimal" min="0" value="110"></div><div><label for="drinks">Alcohol per adult per day ($)</label><input id="drinks" type="number" inputmode="decimal" min="0" value="20"></div><div><label for="tip">Tip on food and drinks (%)</label><input id="tip" type="number" inputmode="decimal" min="0" value="18"><span class="hint">Use 0 for groceries</span></div><div><label for="fun">Activities per person, whole trip ($)</label><input id="fun" type="number" inputmode="decimal" min="0" value="250"><span class="hint">Tours, luau, gear</span></div></fieldset>
+<fieldset class="grid one"><legend>The one to beat (optional)</legend><div><label for="ai">All-inclusive quote, whole trip ($)</label><input id="ai" type="number" inputmode="decimal" min="0" value=""><span class="hint">A Mexico or Caribbean total for the same people and nights</span></div></fieldset></form>
+<div class="bill" aria-live="polite"><h3>YOUR WHOLE BILL</h3><dl>
+<div><dt>Room</dt><dd id="o-room"></dd></div><div><dt>Resort fee</dt><dd id="o-fee"></dd></div><div><dt>Lodging taxes</dt><dd id="o-taxes"></dd></div><div><dt>Parking and car</dt><dd id="o-parking"></dd></div><div><dt>Food</dt><dd id="o-meals"></dd></div><div><dt>Drinks</dt><dd id="o-drinks"></dd></div><div><dt>Tips on food and drinks</dt><dd id="o-tips"></dd></div><div><dt>Activities</dt><dd id="o-fun"></dd></div>
+<div class="total"><dt>Total, before flights</dt><dd id="o-total"></dd></div><div><dt>Per person, per night</dt><dd id="o-pppn"></dd></div></dl><p id="o-say"></p></div>
+<div class="acts noprint"><button class="btn alt" type="button" id="print">Print my bill</button></div>
+<noscript><p>The estimator needs JavaScript. The formula above works on paper too.</p></noscript></section>
+<p class="meta">Left out: flights, souvenirs, spa, travel insurance, and tax on restaurant meals and activities unless you add it to your figures.</p>
+
+<h2>Hawaii lodging taxes in 2026</h2>
+<p>On January 1, 2026, Hawaii's state Transient Accommodations Tax (TAT) rose from 10.25% to 11%. This is the increase often called the "green fee." Each county adds its own room tax, and the general excise tax (GET) applies too. Here's how it stacks on a hotel bill:</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<caption>Taxes on a Hawaii hotel room, 2026</caption>
+<thead><tr><th scope="col">Tax</th><th scope="col">Rate</th><th scope="col">Source</th></tr></thead>
+<tbody>
+<tr><th scope="row">State Transient Accommodations Tax</th><td>11%</td><td><a href="https://data.capitol.hawaii.gov/hrscurrent/Vol04_Ch0201-0257/HRS0237D/HRS_0237D-0002.htm" rel="noopener">HRS §237D-2</a></td></tr>
+<tr><th scope="row">County Transient Accommodations Tax</th><td>3% (each county sets its own)</td><td><a href="https://tax.hawaii.gov/rental/" rel="noopener">Hawaii Dept. of Taxation</a></td></tr>
+<tr><th scope="row">General Excise Tax + county surcharge</th><td>4% + 0.5% (all four counties); businesses may pass on up to about 4.712%</td><td><a href="https://tax.hawaii.gov/geninfo/countysurcharge/" rel="noopener">Hawaii Dept. of Taxation</a></td></tr>
+<tr><th scope="row">Approximate total on room + resort fee</th><td>about 18–19%</td><td>Sum of the above</td></tr>
+</tbody></table></div>
+<p>Two things trip people up. First, resort fees are part of the taxable lodging charge, so they get the full tax too. Second, quotes on third-party sites sometimes show "taxes and fees" as one lump that may or may not include the resort fee. Check the final payment screen.</p>
+
+<h2>The other costs that surprise people</h2>
+<ul>
+<li><strong>Resort fees.</strong> Charged per night at many Hawaii resorts, commonly in the tens of dollars, and they rarely include food. See <a href="/whats-included/">what resort fees typically cover</a>.</li>
+<li><strong>Parking.</strong> Resort and Waikiki hotel parking is charged per night, often heavily. If you only need a car for a day or two, rent for those days only.</li>
+<li><strong>Restaurant prices.</strong> Most food is shipped in, and resort restaurants price accordingly. A breakfast-included rate or a kitchen can save a lot. See the <a href="/ways-to-go-all-inclusive-in-hawaii/">six ways to get close to all-inclusive</a>.</li>
+<li><strong>Gratuities.</strong> Unlike most all-inclusives, Hawaii restaurants, tours, valets and housekeeping expect tips, just like the mainland US.</li>
+<li><strong>Park and activity fees.</strong> Some popular state and national parks charge entry or parking fees, and some require advance reservations. Check the official park site before you go.</li>
+</ul>
+
+<p>Choosing between Hawaii and a beach that really is all-inclusive? See <a href="/hawaii-vs-mexico-caribbean-all-inclusive/">how to compare the two prices fairly</a>.</p>
+
+<!--faq-->
+<h3>What is the hotel tax in Hawaii in 2026?</h3>
+<p>About 18&ndash;19% in total on the room bill. That's the 11% state Transient Accommodations Tax (up from 10.25% on January 1, 2026), a 3% county room tax, and the general excise tax of 4% plus a 0.5% county surcharge, which businesses may pass on at up to about 4.712%. The tax applies to the resort fee as well as the room rate.</p>
+<h3>Are resort fees taxed in Hawaii?</h3>
+<p>Yes. Mandatory resort fees are treated as part of the charge for the room, so the same lodging taxes apply to them. A $45 nightly resort fee costs roughly $53 a night once taxes are added. Always compare the total including taxes and fees, not the base rate.</p>
+<h3>How much should I budget for food in Hawaii per day?</h3>
+<p>It depends far more on where you eat than on the island. Eating every meal at resort restaurants can cost several times as much as a mix of groceries, plate lunches and casual spots. Our estimator uses rough planning figures for three eating styles that you can adjust. The most reliable way to budget is to look up the menus of the resort restaurants where you're staying.</p>
+<h3>Do I need to tip in Hawaii?</h3>
+<p>Yes. Hawaii follows mainland US tipping customs: restaurant servers, bartenders, tour guides, boat crews, valets and housekeeping all generally expect tips. That's a real difference from many Caribbean and Mexican all-inclusives, where gratuities are often built into the price.</p>
+<h3>Is Hawaii more expensive than an all-inclusive in Mexico?</h3>
+<p>Usually, once food and drinks are added, though it depends on the resort and season. Hawaii room rates rarely include meals, lodging taxes total about 18&ndash;19%, and restaurant prices are high because most food is shipped in. A fair comparison sets the full Hawaii total (room, fees, taxes, food, drinks, tips) against the all-inclusive's total price.</p>

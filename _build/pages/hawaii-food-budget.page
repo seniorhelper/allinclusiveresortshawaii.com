@@ -1,0 +1,43 @@
+<!--{
+ "title": "Hawaii Food Budget: Per Day, Per Person, by Travel Style",
+ "desc": "Three ways to eat in Hawaii with the daily math shown, a week for two or a family of four, and a test for whether a breakfast-included rate pays off.",
+ "h1": "How much to budget for food in Hawaii",
+ "lede": "Pick how you eat, not which island. Here are three plans you can take apart and change.",
+ "crumb": "Food budget",
+ "published": "2026-12-24",
+ "app": "Breakfast rate tester",
+ "js": [
+  "/js/breakfast.js"
+ ],
+ "faqh": "Food budget questions"
+}-->
+<div class="answer"><p><strong>A planning start:</strong> about $60 a day per adult if you mostly buy groceries and eat casual, $110 for a mix, and $180 if you mostly eat at the resort. Alcohol and tips are on top. These are our planning figures, not survey averages. Check them against the menus where you will stay.</p></div>
+<h2>What is inside each number</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Daily food plans"><table><caption>One adult, one day, before tips and alcohol</caption><thead><tr><th scope="col">Meal</th><th scope="col">Groceries and casual</th><th scope="col">A mix</th><th scope="col">Mostly resort</th></tr></thead><tbody>
+<tr><th scope="row">Breakfast</th><td class="n">$8</td><td class="n">$18</td><td class="n">$38</td></tr><tr><th scope="row">Lunch</th><td class="n">$18</td><td class="n">$27</td><td class="n">$42</td></tr><tr><th scope="row">Dinner</th><td class="n">$28</td><td class="n">$55</td><td class="n">$85</td></tr><tr><th scope="row">Coffee, snacks, water</th><td class="n">$6</td><td class="n">$10</td><td class="n">$15</td></tr><tr><th scope="row">Day total</th><td class="n"><strong>$60</strong></td><td class="n"><strong>$110</strong></td><td class="n"><strong>$180</strong></td></tr></tbody></table></div>
+<p>Think one line is wrong for you? Change it. Someone who skips breakfast and splits dinner lands well under the middle plan while staying at the same hotel.</p>
+<h2>What a week adds up to</h2>
+<p>Seven nights means eight days of eating. We count a child at 60% of an adult.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Weekly food totals"><table><caption>Seven nights, before tips and alcohol</caption><thead><tr><th scope="col">Who</th><th scope="col">Groceries and casual</th><th scope="col">A mix</th><th scope="col">Mostly resort</th></tr></thead><tbody>
+<tr><th scope="row">Two adults</th><td class="n">$960</td><td class="n">$1,760</td><td class="n">$2,880</td></tr><tr><th scope="row">Two adults, two kids</th><td class="n">$1,536</td><td class="n">$2,816</td><td class="n">$4,608</td></tr></tbody></table></div>
+<p>For the family, moving from mostly resort meals to a mix frees up $1,792. That may be more than you would save by hunting for a cheaper room.</p>
+<h2>Menu price is not table price</h2>
+<p>Hawaii adds general excise tax to restaurant bills, and tipping works as it does on the mainland. A $30 main at the top pass-on rate of about 4.712% is $31.41. An 18% tip on the $30 adds $5.40. You pay $36.81, or about 23% more than the menu says. The state explains the <a href="https://tax.hawaii.gov/geninfo/countysurcharge/">excise tax and county surcharge</a>.</p>
+<h2 id="breakfast">Does the breakfast rate pay off?</h2>
+<p>Find the plain rate and the breakfast rate for the same night. Then look up what you would really order.</p>
+<section class="tool" aria-label="Breakfast rate tester"><form id="bf" novalidate><fieldset class="grid"><legend>Test the rate</legend>
+<div><label for="bx">Extra cost per night ($)</label><input id="bx" type="number" inputmode="decimal" min="0" value="60"><span class="hint">Breakfast rate minus plain rate</span></div><div><label for="bt">Tax on the rate (%)</label><input id="bt" type="number" inputmode="decimal" min="0" step="0.1" value="18.7"></div>
+<div><label for="bp">People who eat</label><input id="bp" type="number" inputmode="numeric" min="1" value="2"></div><div><label for="bm">Breakfast each, menu price ($)</label><input id="bm" type="number" inputmode="decimal" min="0" value="30"></div></fieldset></form>
+<div class="bill" aria-live="polite"><h3>PER NIGHT</h3><dl><div><dt>The breakfast rate costs you</dt><dd id="b1"></dd></div><div><dt>Buying it yourself costs<span>with excise tax and an 18% tip</span></dt><dd id="b2"></dd></div></dl><p id="b3"></p></div></section>
+<p>We tax the full difference as if it were part of the room. Some hotels split the meal out, which lowers the tax, so ask. Some included breakfasts also leave the tip to you.</p>
+<h2>Five moves that cut the bill</h2>
+<ol><li><strong>Order groceries before you fly.</strong> Set a pickup for the drive from the airport.</li><li><strong>Buy breakfast food first.</strong> It is the easiest meal to make in a room with only a small fridge.</li><li><strong>Make lunch your big meal out.</strong> Many places charge less at midday than at dinner. Compare the two menus.</li><li><strong>Pick your splurges now.</strong> Two booked dinners beat seven that just happened.</li><li><strong>Bring a bottle and a small cooler.</strong> Poolside water and snacks add up quietly.</li></ol>
+<p>Want the kitchen plan? It is number five of the <a href="/ways-to-go-all-inclusive-in-hawaii/">six ways to get close to all-inclusive</a>. When your number feels right, drop it into the <a href="/cost/">trip cost estimator</a>.</p>
+
+<!--faq-->
+<h3>Do these figures include tax?</h3>
+<p>Treat them as what you hand over before the tip. Alcohol is separate, because it varies more than anything else on the bill.</p>
+<h3>Is a hotel room with no kitchen a problem?</h3>
+<p>Not if you plan for it. Ask about a refrigerator, a kettle and a microwave. With a fridge alone you can cover breakfast, fruit, drinks and cold lunches.</p>
+<h3>Which island is cheapest for food?</h3>
+<p>We have not found a source solid enough to rank them. What matters more is how close you are to grocery stores and casual places. Waikiki and Kailua-Kona give you more of both than a remote resort coast.</p>

@@ -1,0 +1,42 @@
+<!--{
+ "title": "Hawaii vs Mexico or Caribbean All-Inclusive: Fair Math",
+ "desc": "A Hawaii room rate and a Mexico all-inclusive price are not the same thing. Put both on one bill, see the break-even room rate, and pick the trip that fits.",
+ "h1": "Hawaii or an all-inclusive in Mexico?",
+ "lede": "One price covers the week. The other covers a room. Put them on the same bill before you choose.",
+ "crumb": "Hawaii or Mexico",
+ "published": "2026-12-24",
+ "app": "Break-even room rate finder",
+ "js": [
+  "/js/tie.js"
+ ],
+ "faqh": "Hawaii or Mexico questions"
+}-->
+<div class="answer"><p><strong>Short answer:</strong> on resort cost alone, a true all-inclusive in Mexico or the Caribbean will often win, because a Hawaii rate leaves out food, drinks, fees and tax. Hawaii earns its price if you plan to leave the resort. If you want to stay by one pool for a week, it is hard to beat a place built for that.</p></div>
+<h2>The same week on two bills</h2>
+<p>Two adults, seven nights. The hotel is made up and the quote is an example. The point is which lines appear on each side.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Two bills compared"><table><caption>Example numbers, before flights</caption><thead><tr><th scope="col">Line</th><th scope="col">Hawaii resort</th><th scope="col">All-inclusive</th></tr></thead><tbody>
+<tr><th scope="row">Room, 7 nights</th><td class="n">$2,800</td><td class="n">$5,000</td></tr><tr><th scope="row">Resort fee ($50 a night)</th><td class="n">$350</td><td>In the price</td></tr><tr><th scope="row">Lodging tax (18.7%)</th><td class="n">$589</td><td>Ask. Some places collect a local charge at the desk</td></tr><tr><th scope="row">Parking</th><td class="n">$315</td><td>Rarely needed. Add the airport transfer</td></tr><tr><th scope="row">Food and drinks</th><td class="n">$2,080</td><td>In the price</td></tr><tr><th scope="row">Tips on food and drinks</th><td class="n">$374</td><td>Often covered. Many guests still tip</td></tr><tr><th scope="row">Activities</th><td class="n">$500</td><td>Trips off site cost extra</td></tr><tr><th scope="row">Total</th><td class="n"><strong>$7,008</strong></td><td class="n"><strong>$5,000 plus the extras above</strong></td></tr></tbody></table></div>
+<p>A $400 Hawaii room looked cheaper than a $714-a-night all-inclusive. On one bill it is about $2,000 more.</p>
+<h2>What room rate would make it a tie?</h2>
+<p>Turn the question around. Enter the all-inclusive total, then what you would spend in Hawaii outside the room. This finds the nightly rate where the two trips cost the same.</p>
+<section class="tool" aria-label="Break-even room rate"><form id="tie" novalidate><fieldset class="grid"><legend>Find the tie</legend>
+<div><label for="tq">All-inclusive total ($)</label><input id="tq" type="number" inputmode="decimal" min="0" value="5000"><span class="hint">With transfers and tips</span></div><div><label for="tn">Nights</label><input id="tn" type="number" inputmode="numeric" min="1" value="7"></div>
+<div><label for="to">Hawaii food, drinks, tips, parking and tours ($)</label><input id="to" type="number" inputmode="decimal" min="0" value="3269"><span class="hint">Whole trip</span></div><div><label for="tf">Resort fee per night ($)</label><input id="tf" type="number" inputmode="decimal" min="0" value="50"></div>
+<div><label for="ta">Extra airfare to Hawaii ($)</label><input id="ta" type="number" inputmode="decimal" value="0"><span class="hint">Everyone. Use a minus sign if Hawaii is cheaper</span></div><div><label for="tt">Lodging tax (%)</label><input id="tt" type="number" inputmode="decimal" min="0" step="0.1" value="18.7"></div></fieldset></form>
+<div class="bill" aria-live="polite"><h3>THE TIE</h3><dl><div class="total"><dt>Hawaii room rate per night</dt><dd id="t1"></dd></div></dl><p id="t2"></p></div></section>
+<p>If the answer is lower than any room you can find, the all-inclusive wins on price. You can still pick Hawaii. You will just know what the choice costs.</p>
+<h2>What the bill does not show</h2>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Beyond price"><table><thead><tr><th scope="col">If you care about</th><th scope="col">Hawaii</th><th scope="col">Mexico or Caribbean all-inclusive</th></tr></thead><tbody>
+<tr><th scope="row">Doing nothing</th><td>Possible, but you decide on every meal</td><td>What the place is built for</td></tr><tr><th scope="row">Seeing where you are</th><td>The main reason to go: volcanoes, trails, towns, local food</td><td>Varies. Many guests stay on site</td></tr><tr><th scope="row">Documents (US citizens)</th><td>A domestic flight, so no passport</td><td>Passport needed to fly to Mexico and most islands</td></tr><tr><th scope="row">Money and phone</th><td>US dollars, US plans</td><td>Check exchange, card fees and roaming</td></tr><tr><th scope="row">Drinking on vacation</th><td>You pay per drink, plus tip</td><td>Usually in the price</td></tr><tr><th scope="row">Picky or big eaters</th><td>You choose and pay each time</td><td>Order again at no charge</td></tr></tbody></table></div>
+<h2>Compare the two in five steps</h2>
+<ol><li>Use the same people, nights and dates.</li><li>Get the all-inclusive's total with its own taxes, local charges and transfers.</li><li>Run the Hawaii stay through the <a href="/cost/">trip cost estimator</a>.</li><li>Add flights and bags for both.</li><li>Cross out what you would not use. A light drinker should not pay for an open bar.</li></ol>
+<h2>Pick Hawaii if, pick the other if</h2>
+<p><strong>Hawaii:</strong> you will be off the property most days, you like choosing where to eat, or you have a kitchen. <strong>All-inclusive:</strong> you want one payment, you drink more than a little, or you are feeding teenagers. Torn? A <a href="/ways-to-go-all-inclusive-in-hawaii/">Hawaii cruise or a resort-credit stay</a> sits in the middle.</p>
+
+<!--faq-->
+<h3>Is Hawaii always more expensive?</h3>
+<p>No. A condo with a kitchen, few drinks and cheap flights can bring Hawaii under a high-end all-inclusive. A resort stay with three meals a day on site usually will not.</p>
+<h3>Can I compare nightly rates directly?</h3>
+<p>No. Compare whole-trip totals. One nightly rate feeds you and the other does not.</p>
+<h3>Do all-inclusives have hidden costs too?</h3>
+<p>They can. Ask about airport transfers, premium drinks, certain restaurants, spa visits, local charges paid on arrival and trips off site.</p>

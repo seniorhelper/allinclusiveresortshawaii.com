@@ -1,53 +1,29 @@
-/* Hawaii "all-inclusive-style" trip cost estimator. Runs entirely in the browser; nothing is sent anywhere. */
+/* Hawaii trip cost estimator. Runs in the browser; nothing is sent anywhere. */
 (function () {
-  var form = document.getElementById('calc');
-  if (!form) return;
-  var $ = function (id) { return document.getElementById(id); };
-  var money = function (n) {
-    return '$' + Math.round(n).toLocaleString('en-US');
-  };
-  var num = function (id) {
-    var v = parseFloat($(id).value);
-    return isFinite(v) && v > 0 ? v : 0;
-  };
-
-  $('food-style').addEventListener('change', function () {
-    var v = this.value;
-    if (v) { $('food').value = v; }
-    update();
-  });
-
+  "use strict";
+  var form = document.getElementById("calc"); if (!form) { return; }
+  var $ = function (i) { return document.getElementById(i); };
+  var usd = function (n) { return "$" + Math.round(n).toLocaleString("en-US"); };
+  var num = function (i) { var v = parseFloat($(i).value); return isFinite(v) && v > 0 ? v : 0; };
+  $("food-style").addEventListener("change", function () { $("food").value = this.value; update(); });
   function update() {
-    var nights = num('nights');
-    var adults = num('adults');
-    var kids = num('kids');
-    var room = num('room');
-    var fee = num('fee');
-    var parking = num('parking');
-    var tax = num('tax') / 100;
-    var food = num('food');
-    var fun = num('fun');
-    var days = nights + 1;
-    var people = adults + kids;
-
-    var lodging = (room + fee) * nights;
-    var taxes = lodging * tax;
-    var park = parking * nights;
-    // Kids are budgeted at 60% of the adult food figure.
-    var meals = food * days * (adults + kids * 0.6);
-    var activities = fun * people;
-    var total = lodging + taxes + park + meals + activities;
-
-    $('o-lodging').textContent = money(lodging);
-    $('o-taxes').textContent = money(taxes);
-    $('o-parking').textContent = money(park);
-    $('o-meals').textContent = money(meals);
-    $('o-fun').textContent = money(activities);
-    $('o-total').textContent = money(total);
-    $('o-pppd').textContent = people && days ? money(total / people / days) : '$0';
+    var n = num("nights"), a = num("adults"), k = num("kids"), days = n + 1;
+    var r = { room: num("room") * n, fee: num("fee") * n };
+    r.taxes = (r.room + r.fee) * num("tax") / 100;
+    r.parking = num("parking") * n + num("car");
+    r.meals = num("food") * days * (a + k * 0.6);
+    r.drinks = num("drinks") * days * a;
+    r.tips = (r.meals + r.drinks) * num("tip") / 100;
+    r.fun = num("fun") * (a + k);
+    var total = 0; Object.keys(r).forEach(function (x) { total += r[x]; $("o-" + x).textContent = usd(r[x]); });
+    $("o-total").textContent = usd(total);
+    $("o-pppn").textContent = (a + k) && n ? usd(total / (a + k) / n) : "$0";
+    var q = num("ai"), s = "Room alone: " + usd(r.room) + ". Everything else: " + usd(total - r.room) + ". Food is counted for " + days + " days, because you eat on the day you leave.";
+    if (q) { var d = total - q; s += Math.abs(d) < 1 ? " That matches your all-inclusive quote." : " That is " + usd(Math.abs(d)) + (d > 0 ? " more than" : " less than") + " your all-inclusive quote. Check that both sides include tips, transfers and tours, and add the flights."; }
+    $("o-say").textContent = s;
   }
-
-  form.addEventListener('input', update);
-  form.addEventListener('submit', function (e) { e.preventDefault(); update(); });
+  form.addEventListener("input", update);
+  form.addEventListener("submit", function (e) { e.preventDefault(); update(); });
+  $("print").addEventListener("click", function () { window.print(); });
   update();
 })();

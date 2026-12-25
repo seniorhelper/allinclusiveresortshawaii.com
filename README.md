@@ -1,8 +1,9 @@
 # allinclusiveresortshawaii.com
 
-Static guide site on GitHub Pages (custom domain in `CNAME`, verified to the seniorhelper account).
+Static guide site on GitHub Pages (custom domain in `CNAME`).
 
-- Edit content in `_build/pages.py`, then run `python _build/build.py` to regenerate every page + `sitemap.xml`.
-- `_build/make_images.py` regenerates the original graphics (og.jpg, logo.png).
-- `_build/` is not published (Jekyll skips underscore folders). Don't add `.nojekyll`.
-- No forms, no trackers, CSP via meta tag. Run the site-security-check scanner before every push.
+- Page text lives in `_build/pages/*.page` (JSON header, body, optional FAQ). The hero markup is `_build/hero.part`.
+- Run `python3 _build/build.py` to rebuild every page and `sitemap.xml`. Set `"updated"` in a page header when that page really changes.
+- `_build/` is not published (Jekyll skips underscore folders). Do not add `.nojekyll`.
+- The contact form posts to the lead server. `lead-source.js` must load before `lead-send.js`.
+- No analytics or ad scripts. If one is added, update the CSP in `build.py` and the privacy page first.
